@@ -1,0 +1,12 @@
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+a = pd.read_csv("data/day32_relationships.csv")
+
+plt.figure()
+sns.scatterplot(data=a, x="x", y="y", hue="group", style="category")
+plt.show()
+
+sns.relplot(data=a, x="x", y="y", hue="group", col="category")
+plt.show()
